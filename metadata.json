@@ -1,0 +1,7 @@
+{
+  "name": "AI Voice and Chat Assistant",
+  "description": "An intelligent AI assistant application featuring real-time voice conversations and a smart chat interface, built with the Gemini API.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
